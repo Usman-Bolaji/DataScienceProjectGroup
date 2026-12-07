@@ -1,0 +1,15 @@
+# Large datasets & raw data
+*.csv
+*.xlsx
+*.parquet
+*.h5
+data/
+
+# Virtual environments & secrets
+venv/
+env/
+.env
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
